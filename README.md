@@ -13,7 +13,7 @@ The idea came from a pretty simple problem: during hackathons, college projects,
 ## user notice - 
 
 The website works but the db has been taken down as retirement you can say it was taking up redundant space so it was demolished. 
-Thank you for checking this out, you make check the previews.
+Thank you for checking this out, you may check the previews.
 
 ## AI - Use Note
 
