@@ -12,8 +12,12 @@ The idea came from a pretty simple problem: during hackathons, college projects,
 
 ## user notice - 
 
-The website works but the db has been taken down as retirement you can say it was taking up redundant space ao it was demolished. 
-Thanks you 
+The website works but the db has been taken down as retirement you can say it was taking up redundant space so it was demolished. 
+Thank you for checking this out, you make check the previews.
+
+## AI - Use Note
+
+This project was built using AI (80% - 90%) ofc because it was a AI hackathon, so i would not trust the code completely as this was built in a hurry for the hackathon which was for like 8 hours and has many flaws. These flaws were hidden using alternatives 🥶. Anyways do check it out if its in your interest. 
 
 ## What it does
 
